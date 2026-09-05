@@ -133,7 +133,7 @@ class AshuPanchal:
 <tr>
 <td width="50%" valign="top">
 
-### 🚕 [UrbanPrime](https://github.com/ashu-cloud/UrbanPrime)
+### 🚕 [UrbanPrime](https://github.com/ashu-cloud/Urban-prime)
 **Production-Grade Distributed Ride-Hailing Platform**
 
 `Go 1.22` `gRPC` `Kafka` `Redis Geo` `PostgreSQL` `OSRM` `Centrifugo` `APISIX` `OpenTelemetry`
